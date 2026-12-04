@@ -4,7 +4,7 @@
 
 [pack]
 version = "jargon-attest-v1"
-key_count = 2041295
+key_count = 2046595
 filter_kind = "xorf::BinaryFuse8"
 false_positive_rate_approx = "0.4%"
 hash_function = "xxh64 (xxhash-rust), fixed seed"
@@ -16,19 +16,19 @@ collision_direction = "safe: a false 'attested' only ever suppresses a jargon.me
 [pack.sources.wikipedia]
 description = "Multiword MediaWiki page titles, ns0 (articles), pre-filtered to 2-4 underscore-separated segments"
 input_file = "enwiki-titles"
-input_file_sha256 = "1d95c27ded75613d32974afdb5f0f637c04809fa9a4cabd676efae6fff077a46"
-input_lines_read = 19315921
-input_lines_kept = 2044042
+input_file_sha256 = "46db24f9dba2e3a2153d02e982f732146dfaf9fc0ada309356dd84d328c28e2e"
+input_lines_read = 19359924
+input_lines_kept = 2049381
 source_dump = "enwiki-latest-all-titles-in-ns0.gz"
-source_dump_sha256 = "ae8c3ed228958117d571c28fa030cf1b8be525063b96bde3cb7e7b5362cb4fd7"
+source_dump_sha256 = "045c5561399d3947e02eb014f6f8889498681b3a949ba2c66248efaa1c2ace46"
 license = "CC BY-SA 4.0 and GFDL"
 attribution = "Wikipedia contributors, https://en.wikipedia.org/ — titles only (no article text) are used, as bare compound keys in a membership filter"
 
 [pack.sources.openalex]
 description = "OpenAlex Topics display names"
 input_file = "openalex-topics.txt"
-input_file_sha256 = "48e1cf7e5d7561c7d69d74c07624c5f1c5393c0328d4efb8606bdef241e7ff65"
+input_file_sha256 = "05a9983220203afd90d6fe5c5592ef2d4207e16460b40fdb686c130364f4ea87"
 input_lines_read = 4516
-input_lines_kept = 2622
+input_lines_kept = 2578
 license = "CC0"
 attribution = "OpenAlex (https://openalex.org/), CC0 — no attribution required, credited here as a courtesy"
